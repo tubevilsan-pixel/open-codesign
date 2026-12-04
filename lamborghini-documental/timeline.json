@@ -1,0 +1,65 @@
+[
+  {
+    "scene": 1,
+    "start": 0.0,
+    "end": 8.098,
+    "duration": 8.098,
+    "vo_start": 0.32,
+    "vo_end": 7.924,
+    "vo_duration": 7.604
+  },
+  {
+    "scene": 2,
+    "start": 8.098,
+    "end": 23.15,
+    "duration": 15.052,
+    "vo_start": 8.272,
+    "vo_end": 22.976,
+    "vo_duration": 14.704
+  },
+  {
+    "scene": 3,
+    "start": 23.15,
+    "end": 32.764,
+    "duration": 9.614,
+    "vo_start": 23.324,
+    "vo_end": 32.59,
+    "vo_duration": 9.266
+  },
+  {
+    "scene": 4,
+    "start": 32.764,
+    "end": 41.595,
+    "duration": 8.831,
+    "vo_start": 32.938,
+    "vo_end": 41.421,
+    "vo_duration": 8.483
+  },
+  {
+    "scene": 5,
+    "start": 41.595,
+    "end": 46.559,
+    "duration": 4.964,
+    "vo_start": 41.769,
+    "vo_end": 46.385,
+    "vo_duration": 4.616
+  },
+  {
+    "scene": 6,
+    "start": 46.559,
+    "end": 54.949,
+    "duration": 8.39,
+    "vo_start": 46.733,
+    "vo_end": 54.775,
+    "vo_duration": 8.041
+  },
+  {
+    "scene": 7,
+    "start": 54.949,
+    "end": 60.0,
+    "duration": 5.051,
+    "vo_start": 55.122,
+    "vo_end": 59.52,
+    "vo_duration": 4.398
+  }
+]
